@@ -15,7 +15,7 @@
     <!-- Theme style -->
     <link rel="stylesheet" href="/vendor/admin/dist/css/adminlte.min.css">
     <!-- Modern theme (override) -->
-    <link rel="stylesheet" href="/vendor/admin/dist/css/modern-theme.css?v=2">
+    <link rel="stylesheet" href="/vendor/admin/dist/css/modern-theme.css?v=3">
 </head>
 
 <body class="login-page">
